@@ -4,12 +4,12 @@ Instead of emailing save-files back and forth, a cloud directory is shared betwe
 ## Getting the game to run beautifully
 1. Buy and install Sid Meier's Alpha Centauri Planetary Pack  
 2. Configure the Wine environment  
-Run the Wineskin application [/Applications/Sid Meier's Alpha Centauri.app/Contents/Resources/game/Alpha Centauri Alien Crossfire.app/Wineskin.app]. Go to the [Advanced] pane and set the [Windows EXE] field to [/Program Files/GOG Games/Sid Meier's Alpha Centauri/terranx.exe]. The go to the [Set Screen Options] pane and set the following:
+Run the Wineskin application `/Applications/Sid Meier's Alpha Centauri.app/Contents/Resources/game/Alpha Centauri Alien Crossfire.app/Wineskin.app`. Go to the _Advanced_ pane and set the _Windows EXE_ field to `/Program Files/GOG Games/Sid Meier's Alpha Centauri/terranx.exe`. The go to the [Set Screen Options] pane and set the following:
     * Override Settings: Rootless (windowed), Normal Windows
     * Installer Options: Force normal windows
     * Override Wide control of Screen Settings: Override
 3. Configure the game  
-Replace the text in [Library/Application Support/GOG.com/Sid Meier's Alpha Centauri/Alpha Centauri.Ini] with the following text. This will make the game scale to the screen resolution, minimise loading time and importantly act as a fullscreen window.
+Replace the text in `Library/Application Support/GOG.com/Sid Meier's Alpha Centauri/Alpha Centauri.Ini` with the following text. This will make the game scale to the screen resolution, minimise loading time and importantly act as a fullscreen window.
 
 ```
     [PREFERENCES]
