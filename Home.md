@@ -10,7 +10,7 @@ Go to the _Advanced_ pane and set the _Windows EXE_ field to `/Program Files/GOG
     * Installer Options: Force normal windows
     * Override Wide control of Screen Settings: Override
 3. Configure the game  
-Replace the text in `Library/Application Support/GOG.com/Sid Meier's Alpha Centauri/Alpha Centauri.Ini` with the following text. This will make the game scale to the screen resolution, minimise loading time and importantly act as a fullscreen window.
+Replace the text in `Library/Application Support/GOG.com/Sid Meier's Alpha Centauri/Alpha Centauri.Ini` with the following text. This will make the game scale to the screen resolution, minimise loading time and importantly act properly as a fullscreen window.
 
 ```
     [PREFERENCES]
