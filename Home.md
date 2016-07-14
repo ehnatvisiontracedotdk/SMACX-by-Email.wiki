@@ -12,36 +12,35 @@ Run the Wineskin application [/Applications/Sid Meier's Alpha Centauri.app/Conte
 Replace the text in [Library/Application Support/GOG.com/Sid Meier's Alpha Centauri/Alpha Centauri.Ini] with the following text. This will make the game scale to the screen resolution, minimise loading time and importantly act as a fullscreen window.
 
 `
-    [PREFERENCES]
-    ForceOldVoxelAlgorithm=1
-    [Alpha Centauri]
-    DirectDraw=0
-    ds3d=1
-    eax=1
-
-    FastUnitAnim=0
-    SmoothUnitAnim=0
-    MainFontSize=16
-    InterludeFontSize=16
-    DisableOpeningMovie=1
-    Prefs Format=12
-    Difficulty=0
-    Map Type=0
-    Top Menu=4
-    Faction=1
-    Preferences=10111011111000011001111110000111
-    More Preferences=101110100111000101101001
-    Semaphore=00000000
-    Announce=111100001010101001
-    Rules=1101000001110
-    Customize=0
-    Custom World=2, 1, 1, 1, 1, 1, 1,
-    Time Controls=1
-    WindowsFileBox=0
-    Main Volume=127
-    Voice Volume=85
-    Music Volume=63
-    SFX Volume=95
-    DontResetBeginnerPrefs=0
+  [PREFERENCES]
+  ForceOldVoxelAlgorithm=1
+  [Alpha Centauri]
+  DirectDraw=0
+  ds3d=1
+  eax=1
+  FastUnitAnim=0
+  SmoothUnitAnim=0
+  MainFontSize=16
+  InterludeFontSize=16
+  DisableOpeningMovie=1
+  Prefs Format=12
+  Difficulty=0
+  Map Type=0
+  Top Menu=4
+  Faction=1
+  Preferences=10111011111000011001111110000111
+  More Preferences=101110100111000101101001
+  Semaphore=00000000
+  Announce=111100001010101001
+  Rules=1101000001110
+  Customize=0
+  Custom World=2, 1, 1, 1, 1, 1, 1,
+  Time Controls=1
+  WindowsFileBox=0
+  Main Volume=127
+  Voice Volume=85
+  Music Volume=63
+  SFX Volume=95
+  DontResetBeginnerPrefs=0
 `
 ## Setting up a game
