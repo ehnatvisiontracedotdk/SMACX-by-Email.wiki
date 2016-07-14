@@ -2,7 +2,7 @@ This is a small application for **OS X** to automate the fiddly process of playi
 Instead of emailing save-files back and forth, a cloud directory is shared between the players, and the application manages the files and prompts players when it is their turn.
 
 ## Getting the game to run beautifully
-1. Buy and install Sid Meier's Alpha Centauri Planetary Pack  
+1. Buy and install Sid Meier's Alpha Centauri™ Planetary Pack  
 2. Configure the Wine environment  
 Run the Wineskin application `/Applications/Sid Meier's Alpha Centauri.app/Contents/Resources/game/Alpha Centauri Alien Crossfire.app/Wineskin.app`. Go to the _Advanced_ pane and set the _Windows EXE_ field to `/Program Files/GOG Games/Sid Meier's Alpha Centauri/terranx.exe`. The go to the [Set Screen Options] pane and set the following:
     * Override Settings: Rootless (windowed), Normal Windows
